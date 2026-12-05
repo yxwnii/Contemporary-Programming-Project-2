@@ -1,1 +1,1 @@
-# Contemporary-Programming-Project-2
+# CNS1001 Contemporary Programming Project 2
