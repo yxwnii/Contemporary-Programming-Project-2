@@ -1,0 +1,11 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Backup made automatically when a damaged CSV row is found
+*.bak
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/

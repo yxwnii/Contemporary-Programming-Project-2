@@ -1,0 +1,7 @@
+# Student Budget Tracker - dependencies
+#
+# No third-party packages are required. The project uses only modules that
+# come with Python itself (csv, datetime, decimal, pathlib, shutil), so there
+# is nothing to install with pip.
+#
+# Python 3.8 or newer is needed (tested on Python 3.12).
